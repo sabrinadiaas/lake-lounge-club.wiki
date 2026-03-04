@@ -1,4 +1,3 @@
-**Objetivos Específicos**
 * Gerenciar o cadastro de sócios e seus dependentes;
 * Controlar o limite de convites para não-sócios que cada sócio pode ter por mês;
 * Validação do status financeiro do sócio no momento da entrada;
