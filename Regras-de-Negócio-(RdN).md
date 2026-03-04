@@ -1,5 +1,3 @@
-# Regras de Negócio (RdN)
-
 > As Regras de Negócio do clube estabelecem as premissas e restrições que orientam as atividades de gestão de acessos, convidados e dependentes.
 
 ***
