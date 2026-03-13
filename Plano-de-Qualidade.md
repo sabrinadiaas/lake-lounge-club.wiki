@@ -33,7 +33,7 @@
 ## Descrição das métricas utilizadas.
 
 
-### 1. Segurança:
+#### 1. Segurança:
 O foco da métrica de segurança é garantir que o controle de acesso seja rápido e seguro, impedindo as entradas não autorizadas e mantendo o histórico de logs íntegro.
 
 _Métricas utilizadas:_
@@ -45,7 +45,7 @@ Cálculo (TRVA): Hórario da Resposta - Hórario da Leitura(em milissegundos).
 Falha de Registro de Logs (FRL): Mede a eficácia do sistema em gravar todas as tentativas de entrada e saída
 Cálculo: (acessos não registrados / total de acessos detectados pelos sensores) x 100
 
-### 2.Confiabilidade(Integridade da RdN):
+#### 2.Confiabilidade(Integridade da RdN):
 O foco da métrica da Confiabilidade é garantir que as regras de negócio automáticas sejam aplicadas sem erros, fazendo com que o sistema repita o trabalho certo todas as vezes. 
 
 _Métricas utilizadas:_
@@ -57,7 +57,7 @@ Taxa de Erro em Limite de Convites(TELC):
 	(Convites emitidos além do limite/total de solicitações) x 100
 
 
-### 3. Usabilidade: 
+#### 3. Usabilidade: 
 O foco dessa métrica é garantir que a interface seja intuitiva para o sócio e eficiente.Permitindo que o funcionamento do sistema seja usado sem o auxílo de tecnicos. 
 
 _Métricas utilizadas:_
@@ -70,7 +70,7 @@ System Usability Scale (SUS): Índice obtido através de um questionário de 10 
 Taxa de Erro do Usuário(TEU): Mostra o porcentual de vezes que o usuário clica em ícones errados ou preenche campos de forma incorreta.
 	Cálculo: (Ações incorretas/total de ações realizadas)x 100
 
-### 4. Desempenho(eficiência):
+#### 4. Desempenho(eficiência):
 O foco da métrica do desempenho é garantir que o sistema mantenha a rapidez mesmo sob grande fluxo de pessas na portaria , efitando então a formação de filas.
 _Métricas utilizadas:_
 	Latência em Pico: Mede o tempo de resposta das requisições focando naquelas que demoram mais. Garantindo então que 95% das validações ocorram em menos de 1 segundo. 
@@ -81,7 +81,7 @@ Taxa de Erro por Sobrecarga:
 Mede o percentual de falhas de procesos quando o sistema atinge o limite de requisições.
 Cálculo:Falhas por Sobrecarga/total de tentativas em Pico)x100 
 
-### 5. Disponibilidade: 
+#### 5. Disponibilidade: 
 O foco dessa métrica é garantir que o sistema de acesso esteja funcionando durante todo o hóraio de funcionamento do clube. Minimizando problemas que possam impedir a entrada dos sócios e convidados. 
 _Métricas utilizadas:_
 	 Índice de Disponibilidade (Uptime):
