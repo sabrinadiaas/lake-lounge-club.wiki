@@ -127,3 +127,21 @@ Taxa de Erro em Limite de Convites(TELC):
 #### 5. Disponibilidade
 * **No escopo do projeto:** A avaliação será realizada de forma procedural. O grupo simulará manualmente quedas do servidor local para validar se a interface do aplicativo exibe as mensagens de erro apropriadas quando o sistema fica indisponível.
 * **Em um cenário real (Profissional):** O monitoramento da meta de 95,5% de *uptime* e a tolerância de no máximo 30 minutos de queda contínua serão feitos em tempo real por ferramentas de observabilidade em nuvem, como AWS CloudWatch, Datadog ou UptimeRobot. Essas ferramentas emitiriam alertas automatizados (via SMS ou Slack) para a equipe de infraestrutura assim que o sistema da portaria parasse de responder.
+
+# 3. Métodos de validação profissionais (cenário real)
+Embora o projeto do curso valide os requisitos de forma funcional e manual, métodos automatizados e em larga escala seriam utilizados em ambientes profissionais, mas esses métodos não são viáveis ​​atualmente devido a restrições de custo e tempo.
+
+#### 1. Testes de carga automatizados
+* Utilizaríamos ferramentas como JMeter ou K6 para simular a entrada simultânea de diversas pessoas. Isso serve para validar se o servidor aguentaria a sobrecarga de acessos sem travar.
+
+#### 2. Auditoria de Segurança e LGPD (PenTest)
+* Uma auditoria realizaria um PenTest agressivo para tentar burlar o sistema e verificaria se o armazenamento de informações sobre os sócios e dependentes está seguro e em conformidade com a LGPD.
+
+#### 3. Monitoramento de disponibilidade em tempo real
+* Para garantir que o tempo de queda nunca passe dos 30 minutos previstos, utilizaríamos ferramentas como UptimeRobot ou DataLog, que monitoram o sistema e avisam a equipe técnica no segundo em que o sistema para de responder.
+
+#### 4. Análise de usabilidade com mapas de calor
+* O aplicativo usaria ferramentas que rastreiam anonimamente onde as pessoas mais clicam e onde travam. Isso mostra na prática se o sistema está realmente intuitivo ou se algo precisa ser mudado.
+
+#### 5. Automação total de testes
+* Cada vez que um programador alterasse ou adicionasse algo ao sistema, robôs fariam automaticamente centenas de testes em poucos segundos. Isso garante com que o aplicativo não pare de funcionar com novas atualizações.
