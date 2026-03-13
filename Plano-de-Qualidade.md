@@ -27,3 +27,5 @@
 5. **Disponibilidade**
     - **Justificativa:** Como o acesso físico ao clube depende totalmente da validação digital das carteirinhas e convites, o sistema precisa estar disponível integralmente durante os horários de funcionamento do clube. Uma falha ou queda no sistema impediria a entrada dos sócios, acarretando um problema.
     - **Metas:** O sistema deve manter sua disponibilidade durante 95,5% do horário de funcionamento do clube com tolerância mínima de 0,5% de indisponibilidade. O tempo máximo de indisponibilidade não deve ultrapassar 30 minutos contínuos. 
+
+# 2. Metodologia para validação do índice obtido
