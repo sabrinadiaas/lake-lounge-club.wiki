@@ -30,7 +30,7 @@
 
 # 2. Metodologia para validação do índice obtido
 
-### Ferramentas e Procedimentos de Medição
+## Ferramentas e Procedimentos de Medição
 
 Para garantir o alcance das metas estabelecidas, os atributos de qualidade serão avaliados por meio dos seguintes procedimentos e ferramentas, categorizados conforme sua aplicabilidade no escopo acadêmico da disciplina e em um cenário profissional.
 
