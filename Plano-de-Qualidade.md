@@ -30,6 +30,70 @@
 
 # 2. Metodologia para validação do índice obtido
 
+## Descrição das métricas utilizadas.
+
+
+### 1. Segurança:
+O foco da métrica de segurança é garantir que o controle de acesso seja rápido e seguro, impedindo as entradas não autorizadas e mantendo o histórico de logs íntegro.
+
+_Métricas utilizadas:_
+
+ Tempo de Resposta de Validação de Acesso (TRVA):
+ Mede o tempo gasto entre a leitura da carteirinha/convite e a resposta do sistema (autorizado/negado).
+Cálculo (TRVA): Hórario da Resposta - Hórario da Leitura(em milissegundos).
+
+Falha de Registro de Logs (FRL): Mede a eficácia do sistema em gravar todas as tentativas de entrada e saída
+Cálculo: (acessos não registrados / total de acessos detectados pelos sensores) x 100
+
+### 2.Confiabilidade(Integridade da RdN):
+O foco da métrica da Confiabilidade é garantir que as regras de negócio automáticas sejam aplicadas sem erros, fazendo com que o sistema repita o trabalho certo todas as vezes. 
+
+_Métricas utilizadas:_
+Índice de Confirmidade de Regra(ICR): Mede o percentual de acessos aprovados ou negados que respeitem as regras de negócio configuradas. 
+.Cálculo: (ações de acordo com a RdN/total de verificação) x 100
+
+Taxa de Erro em Limite de Convites(TELC): 
+   Mede quando tiver um caso onde o quinto convite for emitido para o mesmo sócio no mesmo mês.  
+	(Convites emitidos além do limite/total de solicitações) x 100
+
+
+### 3. Usabilidade: 
+O foco dessa métrica é garantir que a interface seja intuitiva para o sócio e eficiente.Permitindo que o funcionamento do sistema seja usado sem o auxílo de tecnicos. 
+
+_Métricas utilizadas:_
+	Tempo por Tarefa: Mede o tempo médio que o recepcionista leva para validar um convite e mede tambem o tempo em que o sócio leva para gerar um convite. 
+	Cálculo: Média de Tempo: (Tempo de cada tarefa/total de tarefasv realizadas)
+
+System Usability Scale (SUS): Índice obtido através de um questionário de 10 perguntas, aplicado aos usuários aoóes o uso do sistema
+
+	Cálculo: Converter a resposta da escala Likert(1 a 5) para uma pontuação de 0 a 100
+Taxa de Erro do Usuário(TEU): Mostra o porcentual de vezes que o usuário clica em ícones errados ou preenche campos de forma incorreta.
+	Cálculo: (Ações incorretas/total de ações realizadas)x 100
+
+### 4. Desempenho(eficiência):
+O foco da métrica do desempenho é garantir que o sistema mantenha a rapidez mesmo sob grande fluxo de pessas na portaria , efitando então a formação de filas.
+_Métricas utilizadas:_
+	Latência em Pico: Mede o tempo de resposta das requisições focando naquelas que demoram mais. Garantindo então que 95% das validações ocorram em menos de 1 segundo. 
+	Vazã0(Throughput): Mede a capacidade do sistema em processar múltiplas tarefas simultâneamente. 
+Cálculo: Vazão = Total de Validações/tempo em segundos
+
+Taxa de Erro por Sobrecarga: 
+Mede o percentual de falhas de procesos quando o sistema atinge o limite de requisições.
+Cálculo:Falhas por Sobrecarga/total de tentativas em Pico)x100 
+
+### 5. Disponibilidade: 
+O foco dessa métrica é garantir que o sistema de acesso esteja funcionando durante todo o hóraio de funcionamento do clube. Minimizando problemas que possam impedir a entrada dos sócios e convidados. 
+_Métricas utilizadas:_
+	 Índice de Disponibilidade (Uptime):
+ Mede o percentual de tempo em que o sistema esteve em funcionamento em relação ao total de tempo em que o clube esteve funcionando.
+ 
+Cálculo: (Tempo em Operação/Tempo total de Funcionamento) x100
+
+	Tempo de indisponibilidade Contínua:
+ Mede a duração de cada interrupção do sistema para assim garantir que nenhuma queda ultrapasse o tempo limite.
+ 
+Cálculo: Horário de Recuperação - Hórario de Queda ( tempo limite:30 min).  
+
 ## Ferramentas e Procedimentos de Medição
 
 Para garantir o alcance das metas estabelecidas, os atributos de qualidade serão avaliados por meio dos seguintes procedimentos e ferramentas, categorizados conforme sua aplicabilidade no escopo acadêmico da disciplina e em um cenário profissional.
@@ -40,10 +104,17 @@ Para garantir o alcance das metas estabelecidas, os atributos de qualidade serã
 
 * **Em um cenário real (Profissional):** Seriam empregadas ferramentas de automação de testes de segurança da informação, como OWASP ZAP ou SonarQube, para identificar vulnerabilidades na validação do banco de dados.  Além disso, a contratação de testes de invasão (PenTest) seria fundamental para garantir a integridade do banco de adimplentes contra manipulações externas.
 
-#### 2. Confiabilidade (Integridade das RdN)
+2.Confiabilidade(Integridade da RdN):
+O foco da métrica da Confiabilidade é garantir que as regras de negócio automáticas sejam aplicadas sem erros, fazendo com que o sistema repita o trabalho certo todas as vezes. 
 
-* **No escopo do projeto:**  Serão desenvolvidos testes de unidade e testes de integração, manualmente ou com frameworks básicos como JUnit ou Jest, dependendo da linguagem de programação adotada.  Esses testes forçarão o sistema a barrar a emissão do 5º convite e validarão a negação de acesso para CPFs com status “inadimplente”.
-* **Em um cenário real (Profissional):**  Pipelines de CI/CD (Integração e Entrega Contínuas) executariam testes End-to-End (E2E) com ferramentas como Cypress ou Selenium. Esses testes simulariam automaticamente a virada do mês no banco de dados para validar a expiração automática de convites em massa, garantindo 0% de falhas.
+Métricas utilizadas:
+Índice de Confirmidade de Regra(ICR): Mede o percentual de acessos aprovados ou negados que respeitem as regras de negócio configuradas. 
+.Cálculo: (ações de acordo com a RdN/total de verificação) x 100
+
+Taxa de Erro em Limite de Convites(TELC): 
+   Mede quando tiver um caso onde o quinto convite for emitido para o mesmo sócio no mesmo mês.  
+	(Convites emitidos além do limite/total de solicitações) x 100
+
 
 #### 3. Usabilidade
 * **No escopo do projeto:** Para alcançar a meta de 80 pontos na escala EUS/SUS, um formulário (via Google Forms) com o questionário padrão SUS será aplicado a um grupo de controle (colegas de outras equipes) após interagirem com o protótipo do sistema. A acessibilidade (WCAG) será avaliada com extensões gratuitas de navegador, como Lighthouse ou WAVE.
