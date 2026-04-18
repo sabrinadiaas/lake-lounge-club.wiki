@@ -1,5 +1,4 @@
 # Tabela FMEA
-[Programação.xlsx](https://github.com/user-attachments/files/26862113/Programacao.xlsx)
-
+[TabelaFMEA.csv](https://github.com/user-attachments/files/26862138/TabelaFMEA.csv)
 
 # Matriz FMEA
