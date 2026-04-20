@@ -28,4 +28,26 @@
 | RF11 – VISUALIZAR HISTÓRICO DE DEPENDENTES | HISTÓRICO NÃO EXIBIDO OU COM REGISTROS ERRADOS | SÓCIO NÃO MONITORA DEPENDENTES | LOG NÃO ASSOCIADO AO TITULAR OU FILTRO POR DATA INCORRETO | 9 | 2 | 3 | 54 | DEPENDENTE ENTRA E SAI TRÊS VEZES. RESULTADO: TITULAR VISUALIZA HISTÓRICO E DEVE MOSTRAR TODOS OS REGISTROS |
 | RF12 – LISTAR ESPAÇOS DISPONÍVEIS | SISTEMA LISTA ESPAÇO OCUPADO COMO DISPONÍVEL | DUPLA RESERVA | CONDIÇÃO DE CORRIDA EM RESERVAS SIMULTÂNEAS | 7 | 4 | 4 | 112 | DOIS SÓCIOS RESERVAREM MESMO ESPAÇO MESMO HORÁRIO. RESULTADO: APENAS UM CONSEGUE |
 
-# Matriz FMEA
+# Matriz FMEA (Severidade × Ocorrência)
+
+A matriz abaixo mapeia visualmente os riscos levantados na Tabela FMEA. Ela cruza o nível de impacto (Severidade) com a probabilidade de acontecer (Ocorrência). 
+
+**Zonas de Risco:**
+* 🔴 **Risco Crítico:** Exige testes rigorosos e bloqueadores de deploy.
+* 🟠 **Risco Alto:** Prioridade alta nos testes funcionais e de estresse.
+* 🟡 **Risco Médio:** Testes padrão no fluxo principal de validação.
+* 🟢 **Risco Baixo:** Monitoramento e testes secundários.
+
+| Severidade \ Ocorrência | 1 (Raro) | 2 (Ocasional) | 3 (Moderado) | 4 (Frequente) | 5 (Muito Freq.) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **10 (Catastrófica)** | 🟢 RF02 *(Aceita cód. inválido)* | | | | |
+| **9 (Crítica)** | | 🔴 RF01 *(Timeout na API)* <br> 🔴 RF01 *(Pula titular)* <br> 🔴 RF04 *(Convite inadimp.)* <br> 🔴 RF04 *(Dep. inadimp.)* <br> 🔴 RF11 *(Histórico falho)* | 🔴 RF01 *(Falso positivo)* | | |
+| **8 (Alta)** | | 🟠 RF01 *(Falso negativo)* <br> 🟠 RF02 *(Confunde tipos)* <br> 🟠 RF03 *(Não salva entrada)* | 🔴 RF10 *(Erro de boleto)* | | |
+| **7 (Moderada)** | | 🟡 RF03 *(Falta id do recp.)* | 🟡 RF01 *(Valida só na entrada)* <br> 🟡 RF03 *(Saída s/ entrada)* <br> 🟡 RF07 *(Idade s/ comprovante)* | 🟠 RF02 *(Cód. danificado)* <br> 🟠 RF12 *(Dupla reserva)* | |
+| **6 (Baixa)** | | 🟡 RF03 *(Fuso errado)* <br> 🟡 RF08 *(CPF inválido)* <br> 🟡 RF09 *(Nome errado)* | 🟡 RF05 *(Permite 5º convite)* | | 🟠 RF02 *(Tela brilhante)* |
+| **5 (Muito Baixa)** | | 🟢 RF05 *(Reset antes do prazo)* | 🟢 RF03 *(Reg. duplicado)* | 🟡 RF02 *(Falha alta demanda)* <br> 🟡 RF06 *(Não expira convite)* | |
+| **1 a 4 (Mínima)** | | | | | |
+
+---
+**Conclusão da Matriz:**
+Os itens aglomerados nas células de **Severidade 9** (como as falhas de API, entrada de inadimplentes e dependentes sem vínculo verificado) representam o maior perigo para a regra de negócio central do clube (RdN01). Os testes de bloqueio de acesso e segurança da API devem ser a maior prioridade da equipe.
