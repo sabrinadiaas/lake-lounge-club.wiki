@@ -1,5 +1,3 @@
-# Modelo de Caso de Teste
-
 Este documento define o template padrão e as instruções para a criação e documentação dos casos de teste do sistema do clube, utilizando técnicas de caixa preta (Partição de Equivalência, Análise de Valor de Borda e Tabela de Decisão).
 
 ### Template Padrão
