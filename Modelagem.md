@@ -16,7 +16,7 @@ Técnica focada nos limites das regras de negócio (limites de idade, prazos e q
 * [[T18: Bloqueio dependente > 21 anos sem comprovante]]
 * [[T19: Bloqueio dependente >= 25 anos]]
 * [[TF4: Controle ‐ Limite de geração de convite no último dia do mês]]
-* [[TF5: Controle - Limite de tolerância de falha de leitura]]
+* [[TF5: Controle ‐ Limite de tolerância de falha de leitura]]
 
 ---
 
@@ -46,6 +46,6 @@ Técnica aplicada para validar combinações complexas de condições lógicas (
 * [[T20: Validação de parentesco]]
 * [[T24: Sincronização App/Portaria]]
 * [[T25: Consulta histórico pagamentos]]
-* [[TF1: Controle - Falha por liberação sem resposta da API]]
-* [[TF2: Controle - Acesso com titular cancelado]]
-* [[TF3: Controle - Emissão de convite inadimplente]]
+* [[TF1: Controle ‐ Falha por liberação sem resposta da API]]
+* [[TF2: Controle ‐ Acesso com titular cancelado]]
+* [[TF3: Controle ‐ Emissão de convite inadimplente]
