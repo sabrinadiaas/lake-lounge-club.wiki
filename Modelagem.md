@@ -15,7 +15,7 @@ Técnica focada nos limites das regras de negócio (limites de idade, prazos e q
 * [[T17: Cadastro de dependente 21 a 24 anos]]
 * [[T18: Bloqueio dependente > 21 anos sem comprovante]]
 * [[T19: Bloqueio dependente >= 25 anos]]
-* [[TF4: Controle - Limite de geração de convite no último dia do mês]]
+* [[TF4: Controle ‐ Limite de geração de convite no último dia do mês]]
 * [[TF5: Controle - Limite de tolerância de falha de leitura]]
 
 ---
