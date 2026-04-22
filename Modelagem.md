@@ -1,6 +1,6 @@
 # Modelagem de Casos de Teste
 
-Nesta página, os casos de teste estão organizados de acordo com as técnicas de teste de caixa preta aplicadas (Análise de Valor de Borda, Partição de Equivalência e Tabela de Decisão). Cada link abaixo direciona para a documentação individual do caso de teste, seguindo o modelo padrão do projeto.
+Os casos de teste estão organizados de acordo com as técnicas de teste de caixa preta aplicadas (Análise de Valor de Borda, Partição de Equivalência e Tabela de Decisão). Cada link abaixo direciona para a documentação individual do caso de teste, seguindo o modelo padrão do projeto.
 
 ---
 
