@@ -48,4 +48,4 @@ Técnica aplicada para validar combinações complexas de condições lógicas (
 * [[T25: Consulta histórico pagamentos]]
 * [[TF1: Controle ‐ Falha por liberação sem resposta da API]]
 * [[TF2: Controle ‐ Acesso com titular cancelado]]
-* [[TF3: Controle ‐ Emissão de convite inadimplente]
+* [[TF3: Controle ‐ Emissão de convite inadimplente]]
