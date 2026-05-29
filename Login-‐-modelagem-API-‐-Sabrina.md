@@ -26,8 +26,6 @@ Este documento descreve o planejamento dos testes para o endpoint de autenticaç
 }
 ```
 
-<img width="740" height="196" alt="Captura de tela 2026-05-29 170343" src="https://github.com/user-attachments/assets/3bfb689f-8d36-4399-a5a6-33ccbbbbe37f" />
-
 **CT02 — Partição P2 (E-mail Inválido)**
 * **Entrada:**
 
@@ -37,8 +35,6 @@ Este documento descreve o planejamento dos testes para o endpoint de autenticaç
   "senha": "123"
 }
 ```
-
-<img width="734" height="181" alt="Captura de tela 2026-05-29 170239" src="https://github.com/user-attachments/assets/f52a8d43-f03e-4730-a6a2-d8820b97b624" />
 
 **CT03 — Partição P3 (Senha Curta)**
 
@@ -50,7 +46,4 @@ Este documento descreve o planejamento dos testes para o endpoint de autenticaç
   "senha": "1"
 }
 ```
-
-<img width="738" height="170" alt="Captura de tela 2026-05-29 170308" src="https://github.com/user-attachments/assets/adc7e72d-9d1a-4aba-86fb-d69368de0e84" />
-
 
