@@ -34,7 +34,7 @@ Este documento descreve o planejamento dos testes para o endpoint de autenticaç
 {
   "email": "carlosemail.com",
   "senha": "123"
-}```
+}
 
 <img width="734" height="181" alt="Captura de tela 2026-05-29 170239" src="https://github.com/user-attachments/assets/f52a8d43-f03e-4730-a6a2-d8820b97b624" />
 
