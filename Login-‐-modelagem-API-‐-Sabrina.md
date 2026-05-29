@@ -23,14 +23,14 @@ Este documento descreve o planejamento dos testes para o endpoint de autenticaç
 {
   "email": "carlos@email.com",
   "senha": "123"
-}```
+}
 
 <img width="740" height="196" alt="Captura de tela 2026-05-29 170343" src="https://github.com/user-attachments/assets/3bfb689f-8d36-4399-a5a6-33ccbbbbe37f" />
 
 **CT02 — Partição P2 (E-mail Inválido)**
 * **Entrada:**
 
-````json
+```json
 {
   "email": "carlosemail.com",
   "senha": "123"
@@ -46,7 +46,7 @@ Este documento descreve o planejamento dos testes para o endpoint de autenticaç
 {
   "email": "carlos@email.com",
   "senha": "1"
-}```
+}
 
 <img width="738" height="170" alt="Captura de tela 2026-05-29 170308" src="https://github.com/user-attachments/assets/adc7e72d-9d1a-4aba-86fb-d69368de0e84" />
 
