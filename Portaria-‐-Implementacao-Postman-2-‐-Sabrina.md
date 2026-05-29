@@ -1,7 +1,9 @@
 # Implementação de Teste no Postman (Tabela de Decisão)
 
 **Responsável:** Sabrina
+
 **Módulo:** Portaria
+
 **Endpoint:** `POST http://localhost:3000/api/portaria/validar`
 
 Este documento descreve a configuração das requisições e os scripts de automação de testes criados no Postman para o endpoint de validação da portaria, com foco em falhas de leitura.
