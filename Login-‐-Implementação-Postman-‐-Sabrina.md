@@ -46,7 +46,7 @@ pm.test("Validar presença do idSocio no retorno", function () {
 ### Caso de Teste 02 — Validação de E-mail Inválido (P2)
 **Corpo da Requisição (Body - JSON):**
 
-```jason
+```json
 {
   "email": "carlosemail.com",
   "senha": "123"
