@@ -44,16 +44,16 @@ pm.test("Validar presença do idSocio no retorno", function () {
 ```
 
 ### Caso de Teste 02 — Validação de E-mail Inválido (P2)
-Corpo da Requisição (Body - JSON):
+**Corpo da Requisição (Body - JSON):**
 
-JSON
+```jason
 {
   "email": "carlosemail.com",
   "senha": "123"
 }
-Scripts de Teste (Aba "Tests" do Postman):
-
-JavaScript
+````
+**Scripts de Teste (Aba "Tests" do Postman):**
+```JavaScript
 pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
@@ -62,17 +62,20 @@ pm.test("Mensagem de erro para e-mail inválido", function () {
     var json = pm.response.json();
     pm.expect(json.mensagem).to.eql("Email inválido");
 });
-Caso de Teste 03 — Validação de Senha Curta (P3)
-Corpo da Requisição (Body - JSON):
+```
 
-JSON
+### Caso de Teste 03 — Validação de Senha Curta (P3)
+**Corpo da Requisição (Body - JSON):**
+
+```json
 {
   "email": "carlos@email.com",
   "senha": "1"
 }
-Scripts de Teste (Aba "Tests" do Postman):
+```
+**Scripts de Teste (Aba "Tests" do Postman):**
 
-JavaScript
+```JavaScript
 pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
@@ -81,3 +84,4 @@ pm.test("Mensagem de erro para senha curta", function () {
     var json = pm.response.json();
     pm.expect(json.mensagem).to.eql("Senha inválida");
 });
+```
