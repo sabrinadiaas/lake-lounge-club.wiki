@@ -30,6 +30,7 @@ Este endpoint é responsável por autenticar os sócios no sistema do Lake Loung
 ### Respostas (Responses)
 
 **200 — OK (Sucesso)**
+
 Retornado quando as credenciais estão corretas e o usuário é autenticado.
 
 ```json
@@ -40,6 +41,7 @@ Retornado quando as credenciais estão corretas e o usuário é autenticado.
 ```
 
 **400 — Bad Request (Erro de Validação)**
+
 Retornado quando o e-mail está em formato inválido ou a senha possui menos de 3 caracteres.
 
 ```json
@@ -56,6 +58,7 @@ Ou:
 ```
 
 **401 — Unauthorized (Credenciais Incorretas)**
+
 Retornado quando o e-mail ou a senha não coincidem com nenhum registro no banco de dados.
 
 ```json
@@ -65,6 +68,7 @@ Retornado quando o e-mail ou a senha não coincidem com nenhum registro no banco
 ```
 
 **500 — Internal Server Error**
+
 Retornado em caso de falha inesperada no servidor.
 
 ```json
