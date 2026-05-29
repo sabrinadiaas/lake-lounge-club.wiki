@@ -32,5 +32,9 @@
 <img width="736" height="178" alt="Captura de tela 2026-05-29 180100" src="https://github.com/user-attachments/assets/f50597b0-400c-4510-ba78-e822cdec086e" />
 <img width="732" height="188" alt="Captura de tela 2026-05-29 180717" src="https://github.com/user-attachments/assets/818a30ee-b4f5-427d-ab12-85e0f47777e2" />
 
+## Resumo dos resultados
 
+| Total de testes | Aprovados | Reprovados |
+| :--- | :--- | :--- |
+| 2 | 2 | 0 |
 
