@@ -27,7 +27,8 @@ Este endpoint é responsável por autenticar os sócios no sistema do Lake Loung
 }
 ```
 
-***Respostas (Responses)***
+### Respostas (Responses)
+
 **200 — OK (Sucesso)**
 Retornado quando as credenciais estão corretas e o usuário é autenticado.
 
