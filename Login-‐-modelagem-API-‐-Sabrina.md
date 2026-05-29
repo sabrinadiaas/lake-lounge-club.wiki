@@ -26,6 +26,8 @@ Este documento descreve o planejamento dos testes para o endpoint de autenticaç
 }
 ```
 
+Resultado esperado: 200 OK - Login realizado com sucesso
+
 **CT02 — Partição P2 (E-mail Inválido)**
 * **Entrada:**
 
@@ -35,6 +37,8 @@ Este documento descreve o planejamento dos testes para o endpoint de autenticaç
   "senha": "123"
 }
 ```
+
+Resultado esperado: 400 Bad Request - Email inválido
 
 **CT03 — Partição P3 (Senha Curta)**
 
@@ -46,4 +50,6 @@ Este documento descreve o planejamento dos testes para o endpoint de autenticaç
   "senha": "1"
 }
 ```
+
+Resultado esperado: 400 Bad Request - Senha inválida
 
