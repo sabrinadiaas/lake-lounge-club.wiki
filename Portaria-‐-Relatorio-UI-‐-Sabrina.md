@@ -31,9 +31,9 @@ Os arquivos abaixo foram gerados automaticamente pelo Robot Framework após a ex
 
 | Arquivo | Descrição | Link |
 | :--- | :--- | :--- |
-| `report.html` | Resumo executivo da execução dos testes | [Abrir report.html](./report.html) |
-| `log.html` | Log detalhado da execução dos testes | [Abrir log.html](./log.html) |
-| `output.xml` | Resultado bruto da execução dos testes | [Abrir output.xml](./output.xml) |
+| `report.html` | Resumo executivo da execução dos testes | [report.html](https://github.com/user-attachments/files/28410675/report.html) |
+| `log.html` | Log detalhado da execução dos testes | [log.html](https://github.com/user-attachments/files/28410620/log.html) |
+| `output.xml` | Resultado bruto da execução dos testes | [output.xml](https://github.com/user-attachments/files/28410633/output.xml) |
 
 ---
 
