@@ -19,7 +19,8 @@
 *   **Status:** Aprovado ✅
 *   **Evidência (Response Body - Postman):**
 
-<img width="740" height="196" alt="Captura de tela 2026-05-29 170343" src="https://github.com/user-attachments/assets/943d682e-21e4-433a-9a32-f78c8e8d881e" />
+<img width="742" height="233" alt="Captura de tela 2026-05-29 181038" src="https://github.com/user-attachments/assets/2eb68cd3-6b91-4afe-adeb-54ec6e0ddb08" />
+<img width="735" height="185" alt="Captura de tela 2026-05-29 181045" src="https://github.com/user-attachments/assets/32e50172-c7da-4d6c-ad74-cf042401f499" />
 
 ### CT02 — E-mail em formato inválido
 * **Resultado esperado:** 400 Bad Request — Email inválido
@@ -27,7 +28,9 @@
 * **Status:** Aprovado ✅
 * **Evidência (Response Body - Postman):**
 
-<img width="734" height="181" alt="Captura de tela 2026-05-29 170239" src="https://github.com/user-attachments/assets/a3252761-961a-4eff-8f4d-87c2da6ea46b" />
+<img width="742" height="212" alt="Captura de tela 2026-05-29 181115" src="https://github.com/user-attachments/assets/a53830e0-aac2-4d20-ac2f-1ad2419b7f70" />
+<img width="747" height="171" alt="Captura de tela 2026-05-29 181122" src="https://github.com/user-attachments/assets/caec6eff-5e2a-4562-a3b7-d37256032a48" />
+
 
 ### CT03 — Senha com comprimento insuficiente
 * **Resultado esperado:** 400 Bad Request — Senha inválida
@@ -35,7 +38,8 @@
 * **Status:** Aprovado ✅
 * **Evidência (Response Body - Postman):**
 
-<img width="738" height="170" alt="Captura de tela 2026-05-29 170308" src="https://github.com/user-attachments/assets/f30f2350-b024-4c72-bf5e-9328392b8ded" />
+<img width="743" height="172" alt="Captura de tela 2026-05-29 181150" src="https://github.com/user-attachments/assets/3de8e2e8-20f9-461d-ad16-1362fa6767d3" />
+<img width="742" height="165" alt="Captura de tela 2026-05-29 181157" src="https://github.com/user-attachments/assets/a0475be8-6258-41e8-86a7-9aae8b0fdd16" />
 
 ## Resumo dos resultados
 
