@@ -36,3 +36,9 @@
 * **Evidência (Response Body - Postman):**
 
 <img width="738" height="170" alt="Captura de tela 2026-05-29 170308" src="https://github.com/user-attachments/assets/f30f2350-b024-4c72-bf5e-9328392b8ded" />
+
+## Resumo dos resultados
+
+| Total de testes | Aprovados | Reprovados |
+| :--- | :--- | :--- |
+| 3 | 3 | 0 |
