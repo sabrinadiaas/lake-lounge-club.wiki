@@ -1,26 +1,36 @@
-# Modelagem de Testes de Interface (UI)
+# Modelagem de Teste Web — Tabela de Decisão
 
 **Responsável:** Sabrina
 **Módulo:** Portaria (Catraca)
 **Ferramentas:** Robot Framework + SeleniumLibrary
+**Interface:** Tela do Recepcionista (Validação de Acesso)
 
-Este documento descreve os cenários de teste de interface (tela) para o painel do recepcionista do Lake Lounge Club. O objetivo é validar o comportamento visual do sistema e as interações do usuário (digitação e clique) ao processar a leitura de códigos na portaria.
+### Tabela de Decisão
 
----
-
-### Cenários de Teste (Formato BDD)
-
-**Cenário 01: Validação visual de acesso liberado (Sócio Adimplente)**
-*   **Dado** que o recepcionista acessa a página da Portaria
-*   **Quando** ele digita o código válido "S101" no campo de leitura
-*   **E** clica no botão "Validar Acesso"
-*   **Então** o sistema deve exibir a mensagem "Acesso liberado" na tela
-*   **E** a cor da caixa de aviso deve ficar verde
+| Condição / Regra | CT01 | CT02 |
+| :--- | :---: | :---: |
+| **R1 — Código preenchido** | S | N |
+| **R2 — Código válido (Sócio Adimplente)** | S | - |
+| **Resultado esperado** | Acesso liberado | Código obrigatório |
 
 ---
 
-**Cenário 02: Validação visual de erro ao enviar campo vazio**
-*   **Dado** que o recepcionista acessa a página da Portaria
-*   **Quando** ele não preenche o campo de código (deixa vazio)
-*   **E** clica no botão "Validar Acesso"
-*   **Então** o sistema deve exibir um alerta na tela com a mensagem "Código é obrigatório"
+### Casos de Teste Derivados da Tabela de Decisão
+
+**CT01 — Validação visual de acesso liberado (Regras R1 e R2)**
+| Campo | Valor |
+| :--- | :--- |
+| Código | S101 |
+
+**Resultado esperado:**
+O sistema deve exibir a mensagem "Acesso liberado" na tela e a cor da caixa de aviso deve ficar verde.
+
+---
+
+**CT02 — Validação visual de erro ao enviar campo vazio (Faha na Regra R1)**
+| Campo | Valor |
+| :--- | :--- |
+| Código | (vazio) |
+
+**Resultado esperado:**
+O sistema deve exibir um alerta na tela com a mensagem "Código é obrigatório".
