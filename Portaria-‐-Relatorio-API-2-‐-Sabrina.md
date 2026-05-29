@@ -20,6 +20,8 @@
 *   **Evidência (Response Body - Postman):**
 
 <img width="738" height="211" alt="Captura de tela 2026-05-29 180026" src="https://github.com/user-attachments/assets/2b012d3e-06c0-4abd-9116-40466807ad7f" />
+<img width="731" height="180" alt="Captura de tela 2026-05-29 180801" src="https://github.com/user-attachments/assets/7e1c3837-4011-492f-b777-c27a68b74ccd" />
+
 
 ### CT02 — Leitura de Código Inexistente
 * **Resultado esperado:** 404 Not Found — Mensagem informando que o código não foi encontrado.
@@ -28,5 +30,7 @@
 * **Evidência (Response Body - Postman):**
 
 <img width="736" height="178" alt="Captura de tela 2026-05-29 180100" src="https://github.com/user-attachments/assets/f50597b0-400c-4510-ba78-e822cdec086e" />
+<img width="732" height="188" alt="Captura de tela 2026-05-29 180717" src="https://github.com/user-attachments/assets/818a30ee-b4f5-427d-ab12-85e0f47777e2" />
+
 
 
