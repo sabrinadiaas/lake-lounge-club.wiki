@@ -260,7 +260,7 @@ pm.test("Mensagem de erro para maior de 21 sem comprovante", function () {
 
 ---
 
-<!-- obsidian --><h1 data-heading="Resultados de Execução de Testes">Resultados de Execução de Testes</h1>
+<h1 data-heading="Resultados de Execução de Testes">Resultados de Execução de Testes</h1>
 <p><strong>Responsável:</strong> Sarah FM<br>
 <strong>Módulo:</strong> Registro de dependentes<br>
 <strong>Endpoint:</strong> <code>POST /api/dependentes</code></p>
@@ -280,17 +280,19 @@ pm.test("Mensagem de erro para maior de 21 sem comprovante", function () {
 <li><strong>Status:</strong> Aprovado ✅</li>
 <li><strong>Evidência (Response Body - Postman):</strong></li>
 </ul>
-<span class="internal-embed" src="CT1P1.jpg" alt="CT1P1.jpg">CT1P1.jpg</span></p>
-<span class="internal-embed" src="CT1P2.jpg" alt="CT1P2.jpg">CT1P2.jpg</span></p>
+<img width="796" height="290" alt="CT1P1" src="https://github.com/user-attachments/assets/df393b25-5d11-4e69-a643-fd79c5e9dcd7" />
+<img width="793" height="266" alt="CT1P2" src="https://github.com/user-attachments/assets/08467cfd-f003-4baa-b154-666b72e14b74" />
+
 <h3 data-heading="CT02 — Dados Incompletos">CT02 — Dados Incompletos</h3>
 <ul>
 <li><strong>Resultado esperado:</strong> 400 Bad Request — Dados incompletos</li>
 <li><strong>Resultado obtido:</strong> 400 Bad Request — Dados incompletos</li>
 <li><strong>Status:</strong> Aprovado ✅</li>
 <li><strong>Evidência (Response Body - Postman):</strong></li>
-</ul>
-<p><span class="internal-embed" src="CT2P1.jpg" alt="CT2P1.jpg">CT2P1.jpg</span><br>
-<span class="internal-embed" src="CT2P2.jpg" alt="CT2P2.jpg">CT2P2.jpg</span></p>
+</ul
+<img width="804" height="228" alt="CT2P1" src="https://github.com/user-attachments/assets/2c764012-dfd0-4c81-8d04-eff752a66369" />
+<img width="793" height="246" alt="CT2P2" src="https://github.com/user-attachments/assets/2e215441-3b72-4591-8cc3-2eda67881da9" />
+
 <h3 data-heading="CT03 — Idade Excedida">CT03 — Idade Excedida</h3>
 <ul>
 <li><strong>Resultado esperado:</strong> 400 Bad Request — Idade máxima permitida excedida (24 anos)</li>
@@ -298,8 +300,9 @@ pm.test("Mensagem de erro para maior de 21 sem comprovante", function () {
 <li><strong>Status:</strong> Aprovado ✅</li>
 <li><strong>Evidência (Response Body - Postman):</strong></li>
 </ul>
-<p><span class="internal-embed" src="CT3PQ.jpg" alt="CT3PQ.jpg">CT3PQ.jpg</span><br>
-<span class="internal-embed" src="CT3P2.jpg" alt="CT3P2.jpg">CT3P2.jpg</span></p>
+<img width="789" height="264" alt="CT3P1" src="https://github.com/user-attachments/assets/7ab458cc-d045-4fc6-9920-ac25074ef879" />
+<img width="795" height="276" alt="CT3P2" src="https://github.com/user-attachments/assets/361713d3-94b7-4529-8cb1-54dc7a3f1cda" />
+
 <h3 data-heading="CT04 — Maior de 21 anos">CT04 — Maior de 21 anos</h3>
 <ul>
 <li><strong>Resultado esperado:</strong> 400 Bad Request — Comprovante de ensino superior obrigatório para maiores de 21 anos</li>
@@ -307,8 +310,9 @@ pm.test("Mensagem de erro para maior de 21 sem comprovante", function () {
 <li><strong>Status:</strong> Aprovado ✅</li>
 <li><strong>Evidência (Response Body - Postman):</strong></li>
 </ul>
-<p><span class="internal-embed" src="CT4P1.jpg" alt="CT4P1.jpg">CT4P1.jpg</span><br>
-<span class="internal-embed" src="CT4P2.jpg" alt="CT4P2.jpg">CT4P2.jpg</span></p>
+<img width="790" height="259" alt="CT4P1" src="https://github.com/user-attachments/assets/1fdf9de7-6f8f-4108-a819-2b6bfb40f5f2" />
+<img width="791" height="262" alt="CT4P2" src="https://github.com/user-attachments/assets/de20d105-d36e-46df-bea0-2db2511c8d04" />
+
 <h2 data-heading="Resumo dos resultados">Resumo dos resultados</h2>
 
 Total de testes | Aprovados | Reprovados
