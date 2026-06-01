@@ -3,7 +3,7 @@
 <strong>Módulo:</strong> Registro de dependentes<br>
 <strong>Endpoint:</strong> <code>POST /api/dependentes</code></p>
 <p>Este documento descreve o planejamento dos testes para o endpoint de registro de dependentes do Lake Lounge Club, utilizando a técnica de Particionamento de Equivalência para garantir a cobertura das regras de negócio.</p>
-<h3 data-heading="Partições de Equivalência — Autenticação">Partições de Equivalência — Autenticação</h3>
+<h3 data-heading="Partições de Equivalência — Registro de Dependentes">Partições de Equivalência — Registro de Dependentes</h3>
 
 Índice | Partição | Descrição | Resultado Esperado
 -- | -- | -- | --
