@@ -93,9 +93,11 @@ Este endpoint é responsável por cadastrar os dependentes no sistema do Lake Lo
 {
   "idSocio": "string",
   "nome": "string",
-  "idade": int
+  "idade": int,
+  "comprovanteEstudo": boolean (opcional, mas obrigatório para idade ≥ 21 e ≤ 24)
 }
 ```
+
 
 ### Respostas (Responses)
 
