@@ -29,10 +29,10 @@ graph LR
     F -- Não <br> Menor que 21 --> I
 
     %% Estilos visuais para facilitar a leitura
-    style C fill:#f99,stroke:#333,stroke-width:2px
-    style E fill:#f99,stroke:#333,stroke-width:2px
-    style H fill:#f99,stroke:#333,stroke-width:2px
-    style I fill:#9f9,stroke:#333,stroke-width:2px
+    style C fill:#9C2007,stroke:#333,stroke-width:2px
+    style E fill:#9C2007,stroke:#333,stroke-width:2px
+    style H fill:#9C2007,stroke:#333,stroke-width:2px
+    style I fill:#079D68,stroke:#333,stroke-width:2px
 ```
 
 ---
