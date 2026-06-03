@@ -5,7 +5,7 @@
 POST /api/login
 
 ## Descrição
-Responsável por realizar a autenticação de clientes e adminstradores no aplicativo. Caso os dados enviados sejam válidos, o sistema valida as credenciais e retorna um token de acesso para navegar no aplicativo.
+Responsável por realizar a autenticação de clientes e adminstradores no aplicativo. Caso os dados enviados sejam válidos, o sistema valida as credenciais e gera o acesso para navegar no aplicativo.
 
 ## Requisição
 
@@ -23,12 +23,12 @@ Body
 
 ###  **200- Autenticado com sucesso**
 
-<img width="1286" height="416" alt="image" src="https://github.com/user-attachments/assets/86831dd6-ed2d-47d8-bede-c2d6c8d2e2f4" />
+<img width="860" height="43" alt="image" src="https://github.com/user-attachments/assets/e53fd0fc-c4af-4a96-8e1b-5b09bb378be2" />
 
 ### **400- Senha inválida**
 
-<img width="678" height="205" alt="image" src="https://github.com/user-attachments/assets/3b1e7fe7-2e2e-4f12-9d57-e55910cb0b60" />
+<img width="416" height="49" alt="image" src="https://github.com/user-attachments/assets/742ef14b-c604-49bb-ad35-c010f49129b9" />
 
 ### **401- Credenciais inválidas**
 
-<img width="584" height="197" alt="image" src="https://github.com/user-attachments/assets/8a34f99d-2b00-43c5-99af-990b4a2a8b2c" />
+<img width="530" height="38" alt="image" src="https://github.com/user-attachments/assets/199e9e37-433a-4226-9ca0-102c97f20a19" />
