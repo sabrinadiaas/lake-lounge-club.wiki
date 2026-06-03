@@ -34,11 +34,3 @@ Credenciais inválida
 
 ### Resultado Esperado 
 Autenticado com sucesso
-
-## CT04 — Borda B1: Senha inválida (Comprimento insuficiente)
-
-<img width="748" height="179" alt="image" src="https://github.com/user-attachments/assets/48e8e593-cdbe-4341-b20b-963fead1b1af" />
-
-### Resultado Esperado 
-Senha iválida
-
