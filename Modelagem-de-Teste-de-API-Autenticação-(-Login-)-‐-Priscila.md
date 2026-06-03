@@ -9,9 +9,6 @@ Endpoint
 **Particição de Equivalência - E-mail**
 <img width="1872" height="201" alt="image" src="https://github.com/user-attachments/assets/93705d9f-919c-401f-b504-a1a41159e0b9" />
 
-**Análise de Valor de Borda - Senha**
-<img width="1864" height="146" alt="image" src="https://github.com/user-attachments/assets/ae3e0b60-fcd2-47e8-a00e-3813baa267b6" />
-
 # Casos de teste
 ### **CT01 — Partição P1: E-mail Inválido**
 
