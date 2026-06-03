@@ -34,3 +34,12 @@
 
 ### **_Evidência (Postman)_**
 <img width="612" height="268" alt="image" src="https://github.com/user-attachments/assets/79ec1f25-7e20-48d8-8286-54047f5b7c98" />
+
+*  ### **Resumo dos resultados**
+
+| Total de testes | Aprovados | Reprovados |
+| :--- | :---: | ---: |
+| 3 | 3 | 0 |
+
+### Conclusão
+As evidências de execução confirmam que a API do sistema respondeu de forma totalmente consistente com as regras de negócio modeladas para o controle de acesso de usuários.
