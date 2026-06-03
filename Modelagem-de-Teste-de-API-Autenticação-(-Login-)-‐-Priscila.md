@@ -29,7 +29,7 @@ Credenciais inválida
 
 ## CT03 — Partição P3: Login com Sucesso 
 
-<img width="771" height="185" alt="image" src="https://github.com/user-attachments/assets/51ce275e-516e-48ee-ba72-980f76312463" />
+<img width="509" height="143" alt="image" src="https://github.com/user-attachments/assets/bf444f35-2f18-4aef-809c-acd49558b12b" />
 
 
 ### Resultado Esperado 
