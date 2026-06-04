@@ -1,4 +1,4 @@
-# Modelagem do testee de interface de usuário - Tela de Login 
+# Modelagem do teste de interface de usuário - Tela de Login 
 
 ##  Tabela de Decisão - Tela de Login
 
@@ -25,15 +25,3 @@ Os cenários abaixo foram modelados para validar o comportamento dos elementos v
 * **Resultado esperado:**
 
  Exibição da mensagem de "Login Realizado com sucesso".
-
-## Cenário 2 - Campos Obrigatórios Vazios
-* **Objetivo:** Validar se a interface exibe alertas visuais caso o usuário clique em "Entrar" com um dos campos, ou os dois campos totalmente vazios. 
-
-| Campo | Valor |
-| :--- | :--- |
-| E-mail | (vazio |
-| Senha | (vazio) |	
-
-* **Resultado esperado:**
-
-Exibição das mensagens de alerta de campos obrigatórios na tela (ex: "E-mail obrigatório" / "Senha obrigatória").
