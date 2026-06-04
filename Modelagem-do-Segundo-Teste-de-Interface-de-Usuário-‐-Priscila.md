@@ -17,4 +17,28 @@ A técnica foi aplicada para garantir que o sistema bloqueie o envio de dados in
 
 * **Resultado esperado:**
 
-Exibição da mensagem: "Email inválido" ou "Senha inválida".
+Exibição da mensagem: "Email inválido".
+
+###  Caso de Teste 3 - Apenas o campo de E-mail preenchido
+* **Objetivo:** Garantir  com que o sistema identifique que a senha não foi fornecida.
+
+| Campo | Valor |
+| :--- | :--- |
+| E-mail | carlos@email.com |
+| Senha | (vazio) |
+
+* **Resultado esperado:**
+
+Exibição da mensagem: "Senha inválida"
+
+###  Caso de Teste 4 - Apenas o campo de Senha preenchido
+* **Objetivo:** Garantir  com que o sistema identifique que o e-mail não foi fornecido
+
+| Campo | Valor |
+| :--- | :--- |
+| E-mail | (vazio)  |
+| Senha | 123 |
+
+* **Resultado esperado:**
+
+Exibição da mensagem: "Email inválido"
