@@ -23,4 +23,12 @@ A interface gráfica do **Lake Lounge Club** comportou-se de forma robusta, disp
 
 ### Evidência de Execução 
 
-<img width="1179" height="398" alt="image" src="https://github.com/user-attachments/assets/f8b94302-7158-4348-abb9-2fd69ad45e56" />
+<img width="1179" height="398" alt="Captura de tela 2026-06-04 194600" src="https://github.com/user-attachments/assets/a1f760ee-5500-464c-aff4-cd816d7c254a" />
+
+### Link do repositório:
+
+[UI - 2](https://github.com/sabrinadiaas/lake-lounge-club/commit/04ff5b81ff5b0895a1a93a8aa4dc4cd513ac490f)
+
+Comando de execução utilizado
+
+``robot login_tests2_individual.robot``
