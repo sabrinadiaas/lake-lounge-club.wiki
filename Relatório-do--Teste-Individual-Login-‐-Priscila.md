@@ -19,3 +19,10 @@ A automação executou com total fluidez o cenário de teste. O Robot Framework 
 
 <img width="1156" height="171" alt="image" src="https://github.com/user-attachments/assets/4c847f25-b350-404a-868d-593070de3a59" />
 
+### Link do repositório - 
+[UI - 1](https://github.com/sabrinadiaas/lake-lounge-club)
+
+Comando de execução utilizado:
+
+`robot login_tests_individual.robot`
+
