@@ -23,7 +23,6 @@
 - **Status:** Aprovado ✅
 
 <img width="958" height="159" alt="Screenshot 2026-06-05 at 3 51 41 PM" src="https://github.com/user-attachments/assets/bfed516f-e7bc-4f7d-99e0-01ef1488317c" />
-<img width="958" height="159" alt="Screenshot 2026-06-05 at 3 51 41 PM" src="https://github.com/user-attachments/assets/bfed516f-e7bc-4f7d-99e0-01ef1488317c" />
 
 ---
 
@@ -33,7 +32,6 @@
 - **Resultado obtido:** 200 OK — status: "INADIMPLENTE"
 - **Status:** Aprovado ✅
 
-<img width="958" height="159" alt="Screenshot 2026-06-05 at 3 51 58 PM" src="https://github.com/user-attachments/assets/5939e614-3f3f-488d-a0db-bc631711d94e" />
 <img width="958" height="159" alt="Screenshot 2026-06-05 at 3 51 58 PM" src="https://github.com/user-attachments/assets/5939e614-3f3f-488d-a0db-bc631711d94e" />
 
 
@@ -46,7 +44,6 @@
 - **Status:** Aprovado ✅
 
 <img width="958" height="159" alt="Screenshot 2026-06-05 at 3 52 16 PM" src="https://github.com/user-attachments/assets/6f40aaaf-b5ff-472c-af0d-335f43a34db1" />
-<img width="958" height="159" alt="Screenshot 2026-06-05 at 3 52 16 PM" src="https://github.com/user-attachments/assets/6f40aaaf-b5ff-472c-af0d-335f43a34db1" />
 
 
 ---
@@ -57,7 +54,6 @@
 - **Resultado obtido:** 404 Not Found — Sócio não encontrado
 - **Status:** Aprovado ✅
 
-<img width="958" height="159" alt="Screenshot 2026-06-05 at 3 50 27 PM" src="https://github.com/user-attachments/assets/f99749cf-f803-47ec-b05c-7721d6f4478d" />
 <img width="958" height="159" alt="Screenshot 2026-06-05 at 3 50 27 PM" src="https://github.com/user-attachments/assets/f99749cf-f803-47ec-b05c-7721d6f4478d" />
 
 
