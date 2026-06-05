@@ -1,6 +1,6 @@
 # Modelagem de Teste de API — Particionamento de Equivalência
 
-**Responsável:** Artur
+**Responsável:** Artur  
 **Módulo:** Financeiro do Sócio  
 **Endpoint:** `GET /api/financeiro/:idSocio`
 
