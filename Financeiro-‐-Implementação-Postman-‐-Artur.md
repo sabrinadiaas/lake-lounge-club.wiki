@@ -26,14 +26,14 @@ pm.test("Status code deve ser 200", function () {
     pm.response.to.have.status(200);
 });
 
-pm.test("Status financeiro deve ser adimplente", function () {
+pm.test("Status financeiro deve ser ADIMPLENTE", function () {
     var json = pm.response.json();
-    pm.expect(json.status).to.eql("adimplente");
+    pm.expect(json.status).to.eql("ADIMPLENTE");
 });
 
-pm.test("Resposta deve conter dados de mensalidade", function () {
+pm.test("Resposta deve conter mensalidadeAtual", function () {
     var json = pm.response.json();
-    pm.expect(json).to.have.property("mensalidade");
+    pm.expect(json).to.have.property("mensalidadeAtual");
 });
 ```
 
@@ -50,14 +50,14 @@ pm.test("Status code deve ser 200", function () {
     pm.response.to.have.status(200);
 });
 
-pm.test("Status financeiro deve ser inadimplente", function () {
+pm.test("Status financeiro deve ser INADIMPLENTE", function () {
     var json = pm.response.json();
-    pm.expect(json.status).to.eql("inadimplente");
+    pm.expect(json.status).to.eql("INADIMPLENTE");
 });
 
-pm.test("Situação da mensalidade deve indicar atraso", function () {
+pm.test("Mensalidade atual deve indicar Vencida", function () {
     var json = pm.response.json();
-    pm.expect(json.mensalidade.situacao).to.eql("em atraso");
+    pm.expect(json.mensalidadeAtual).to.eql("Vencida");
 });
 ```
 
@@ -89,12 +89,12 @@ pm.test("Mensagem de erro para sócio não encontrado", function () {
 **Scripts de Teste:**
 
 ```javascript
-pm.test("Status code deve ser 400", function () {
-    pm.response.to.have.status(400);
+pm.test("Status code deve ser 404", function () {
+    pm.response.to.have.status(404);
 });
 
-pm.test("Mensagem de erro para ID inválido", function () {
+pm.test("Mensagem de erro para ID não encontrado", function () {
     var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("ID inválido");
+    pm.expect(json.mensagem).to.eql("Sócio não encontrado");
 });
 ```
