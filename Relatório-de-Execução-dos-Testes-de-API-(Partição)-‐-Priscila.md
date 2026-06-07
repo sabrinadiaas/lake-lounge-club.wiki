@@ -4,8 +4,6 @@
 
 **Resultado esperado:** 400 - Email inválido
 
-**Resultado esperado:** 400 - Email inválido
-
 **Status: Aprovado**
 
 ### **_Evidência (Postman)_**
@@ -16,8 +14,6 @@
 
 **Resultado esperado:** 401 - Credenciais incorretas
 
-**Resultado esperado:** 401 - Credenciais incorretas
-
 **Status: Aprovado**
 
 ### **_Evidência (Postman)_**
@@ -25,8 +21,6 @@
 <img width="622" height="295" alt="image" src="https://github.com/user-attachments/assets/849b449c-f2c9-4904-bf38-20b963c870d4" />
 
 ## Caso de Teste 03 - Login com Sucesso
-
-**Resultado esperado:** 200 - Login com Sucesso
 
 **Resultado esperado:** 200 - Login com Sucesso
 
