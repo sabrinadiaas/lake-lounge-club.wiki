@@ -6,7 +6,7 @@
 ## Ambiente de testes
 *   **Ferramenta:** Postman
 *   **Ambiente:** Local (localhost)
-*   **Base URL:** http://localhost:0000
+*   **Base URL:** http://localhost:8080
 *   **Data de execução:** 12/06/2026
 
 ---
