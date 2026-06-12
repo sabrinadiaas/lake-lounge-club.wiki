@@ -2,7 +2,7 @@
 **Responsável:** Mariana \
 **Módulo:** Gestão de Convites \
 **Endpoint:** `POST /api/convites` \
-\
+
 ### Partições de Equivalência - Limite Mensal de Convites 
 
 | Índice | Partição | Descrição | Resultado Esperado |
