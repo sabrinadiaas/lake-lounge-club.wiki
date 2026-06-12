@@ -1,7 +1,7 @@
 # Análise de Valor de Borda
 **Responsável:** Mariana \
 **Módulo:** Gestão de Convites \
-**Endpoint:** `POST /api/convites` \
+**Endpoint:** `POST /api/convites` 
 
 ### Partições de Equivalência - Limite Mensal de Convites 
 
