@@ -32,7 +32,7 @@ Os arquivos abaixo foram gerados automaticamente pelo Robot Framework após a ex
 
 | Arquivo | Descrição | Link |
 | :--- | :--- | :--- |
-| `report.html` | Resumo executivo da execução dos testes | [report.html](https://github.com/sabrinadiaas/lake-lounge-club/blob/main/report.html) |
+| `report.html` | Resumo executivo da execução dos testes | [report.html](/Users/marianalopes/Desktop/lakeloungeclub/log.html) |
 | `log.html` | Log detalhado da execução dos testes | [log.html](https://github.com/sabrinadiaas/lake-lounge-club/blob/main/log.html) |
 | `output.xml` | Resultado bruto da execução dos testes | [output.xml](https://github.com/sabrinadiaas/lake-lounge-club/blob/main/output.xml) |
 
