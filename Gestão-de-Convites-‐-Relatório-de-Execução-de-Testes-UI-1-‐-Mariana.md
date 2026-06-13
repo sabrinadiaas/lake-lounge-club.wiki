@@ -1,6 +1,6 @@
 # Relatório de Execução de Testes — Emissão de Novos Convites
 
-**Responsável:** Mariana
+**Responsável:** Mariana \
 **Módulo:** Gestão de Convites
 
 ## Ambiente de Testes
