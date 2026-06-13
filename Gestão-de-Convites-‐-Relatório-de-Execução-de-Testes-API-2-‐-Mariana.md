@@ -18,7 +18,8 @@
 *   **Resultado obtido:** 201 - Convite emitido com sucesso
 *   **Status:** Aprovado ✅
 ### Evidência (Response Body - Postman):
-<img width="754" height="104" alt="Screenshot 2026-06-12 at 23 41 11" src="https://github.com/user-attachments/assets/d62c902d-b9cb-45c0-9021-b82cf25b255e" />
+
+IMAGEM
 
 ### CT02 - Inadimplência de Plano
 *   **Resultado esperado:** 403 - Bloqueado: Mensalidade em atraso
