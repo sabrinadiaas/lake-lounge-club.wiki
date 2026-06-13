@@ -15,19 +15,15 @@
 
 ### CT01 — Quantidade abaixo do limite (3º Convite)
 *   **Resultado esperado:** 201 - Convite emitido com sucesso
-*   **Resultado obtido:** 201 - Convite emitido com sucesso
-*   **Status:** Aprovado ✅
 ### Evidência (Response Body - Postman):
 
-IMAGEM
+<img width="2198" height="148" alt="image" src="https://github.com/user-attachments/assets/1c9b6998-cafd-4521-b5a3-d9fbb5b59bdb" />
 
 ### CT02 - Limite exato / Borda (4º Convite)
 *   **Resultado esperado:** 201 - Convite emitido com sucesso
-*   **Resultado obtido:** 201 - Convite emitido com sucesso
-*   **Status:** Aprovado ✅
 ### Evidência (Response Body - Postman):
 
-IMAGEM
+<img width="2198" height="148" alt="image" src="https://github.com/user-attachments/assets/04ff5dc8-9fc0-4279-b799-8ca2fb281ebe" />
 
 ### CT03 - Quantidade acima do limite (5º Convite)
 *   **Resultado esperado:** 400 - Limite mensal de convites excedido
@@ -35,13 +31,13 @@ IMAGEM
 *   **Status:** Aprovado ✅
 ### Evidência (Response Body - Postman):
 
-IMAGEM
+<img width="2198" height="148" alt="image" src="https://github.com/user-attachments/assets/9e57b9a8-80eb-42f5-a511-92b6d39252cd" />
 
 ## Resumo dos resultados
 
 | Total de testes | Aprovados | Reprovados |
 | :--- | :--- | :--- |
-| 0 | 0 | 0 |
+| 3 | 1 | 2 |
 
 ## Conclusão
 A conclusão é...
