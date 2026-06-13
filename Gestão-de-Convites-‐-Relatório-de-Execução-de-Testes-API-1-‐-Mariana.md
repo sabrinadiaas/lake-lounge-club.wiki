@@ -40,4 +40,5 @@
 | 3 | 1 | 2 |
 
 ## Conclusão
-A conclusão é...
+A conclusão é que a aplicação está respondendo consistentemente com a mensagem 'Dados incompletos' e com o código de estado HTTP 400 (Bad Request) quando tenta realizar uma ação (provavelmente o envio ou emissão de um convite).
+Esta resposta fixa está fazendo com que os cenários de sucesso e de erro de limite falhem, porque o servidor não está processando os dados conforme o esperado.
