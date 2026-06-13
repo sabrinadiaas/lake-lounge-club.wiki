@@ -32,9 +32,9 @@ Os arquivos abaixo foram gerados automaticamente pelo Robot Framework após a ex
 
 | Arquivo | Descrição | Link |
 | :--- | :--- | :--- |
-| `report.html` | Resumo executivo da execução dos testes | [report.html](https://github.com/sabrinadiaas/lake-lounge-club/blob/main/report.html) |
-| `log.html` | Log detalhado da execução dos testes | [log.html](https://github.com/sabrinadiaas/lake-lounge-club/blob/main/log.html) |
-| `output.xml` | Resultado bruto da execução dos testes | [output.xml](https://github.com/sabrinadiaas/lake-lounge-club/blob/main/output.xml) |
+| `report.html` | Resumo executivo da execução dos testes | [report.html](https://github.com/marianalopess27/Teste-1-de-UI/blob/main/report.html) |
+| `log.html` | Log detalhado da execução dos testes | [log.html](https://github.com/marianalopess27/Teste-1-de-UI/blob/main/log.html) |
+| `output.xml` | Resultado bruto da execução dos testes | [output.xml](https://github.com/marianalopess27/Teste-1-de-UI/blob/main/output.xml) |
 
 ---
 
