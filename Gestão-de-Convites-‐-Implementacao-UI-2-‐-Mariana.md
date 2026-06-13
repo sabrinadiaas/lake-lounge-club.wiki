@@ -1,5 +1,5 @@
 # Implementação de Teste de Interface 2 (Robot Framework)
-**Responsável:** Mariana
+**Responsável:** Mariana \
 **Módulo:** Gestão de Convites
 
 ### Validar Convites
