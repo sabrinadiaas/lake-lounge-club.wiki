@@ -19,7 +19,7 @@
 *   **Status:** Aprovado ✅
 ### Evidência (Response Body - Postman):
 
-IMAGEM
+<img width="2198" height="148" alt="image" src="https://github.com/user-attachments/assets/770bcce7-7127-43a6-83c4-454469d4aad1" />
 
 ### CT02 - Inadimplência de Plano
 *   **Resultado esperado:** 403 - Bloqueado: Mensalidade em atraso
@@ -27,7 +27,7 @@ IMAGEM
 *   **Status:** Aprovado ✅
 ### Evidência (Response Body - Postman):
 
-IMAGEM
+<img width="2198" height="148" alt="image" src="https://github.com/user-attachments/assets/a208f3e0-4ea9-4370-881f-baf79fb759a1" />
 
 ### CT03 - Pendência Interna
 *   **Resultado esperado:** 403 - Bloqueado: Pendências financeiras no clube
@@ -35,13 +35,14 @@ IMAGEM
 *   **Status:** Aprovado ✅
 ### Evidência (Response Body - Postman):
 
-IMAGEM
+<img width="2198" height="148" alt="image" src="https://github.com/user-attachments/assets/442feb18-ecb8-465c-abb3-d49b2519e0fe" />
 
 ## Resumo dos resultados
 
 | Total de testes | Aprovados | Reprovados |
 | :--- | :--- | :--- |
-| 0 | 0 | 0 |
+| 3 | 3 | 0 |
 
 ## Conclusão
-A conclusão é...
+A conclusão mudou positivamente, porque os testes agora estão passando (Passed) com sucesso.
+O problema anterior (onde tudo retornava 400 com "Dados incompletos") foi resolvido. A API agora está processando os dados corretamente e respondendo com os códigos de estado e mensagens de erro de negócio esperadas para cada cenário.
